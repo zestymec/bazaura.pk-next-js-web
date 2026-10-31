@@ -46,7 +46,7 @@ export function NewsletterForm({ variant = "light" }: { variant?: "light" | "dar
       <button
         type="submit"
         disabled={status === "loading"}
-        className="h-11 rounded-full bg-brand-600 text-sm font-semibold text-white hover:bg-brand-500 disabled:opacity-60"
+        className="h-11 rounded-full bg-brand-600 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-60"
       >
         {status === "loading" ? "Subscribing…" : "Subscribe"}
       </button>

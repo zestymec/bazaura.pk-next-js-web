@@ -9,7 +9,7 @@ export default function RegisterPage() {
   return (
     <>
       <h1 className="text-3xl font-bold">Create your account</h1>
-      <p className="mt-2 text-ink-muted">Join Bazaura for exclusive deals and faster checkout.</p>
+      <p className="mt-2 text-ink-muted">Join BazAura for exclusive deals and faster checkout.</p>
 
       {/* TODO: connect to registration API */}
       <form className="mt-8 space-y-5">

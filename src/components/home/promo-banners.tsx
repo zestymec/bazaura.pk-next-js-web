@@ -4,11 +4,11 @@ import { ArrowRight } from "lucide-react";
 
 const banners = [
   {
-    title: "Eid Collection",
-    subtitle: "Festive lawn & pret — new arrivals",
+    title: "Winter Collection '26",
+    subtitle: "Khaddar, karandi & shawls — new arrivals",
     href: "/category/women",
     image: "https://picsum.photos/seed/bz-promo-eid/900/600",
-    tone: "from-brand-950/90",
+    tone: "from-brand-900/90",
   },
   {
     title: "Gadget Week",

@@ -54,7 +54,7 @@ export function MobileMenu() {
                   onClick={close}
                   className={cn(
                     "flex items-center justify-between rounded-lg px-3 py-3 font-medium hover:bg-surface-muted",
-                    item.highlight && "text-danger",
+                    item.highlight && "font-semibold text-brand-600",
                   )}
                 >
                   {item.title}

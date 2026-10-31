@@ -43,7 +43,7 @@ export function ProductCard({ product, priority }: { product: CardProduct; prior
         <div className="absolute top-3 left-3 flex flex-col gap-1.5">
           {soldOut && <Badge tone="neutral">Sold out</Badge>}
           {!soldOut && discount > 0 && <Badge tone="sale">-{discount}%</Badge>}
-          {!soldOut && product.isNew && <Badge tone="brand">New</Badge>}
+          {!soldOut && product.isNew && <Badge tone="dark">New</Badge>}
         </div>
       </Link>
 

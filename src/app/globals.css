@@ -1,53 +1,57 @@
 @import "tailwindcss";
 
 /* ==========================================================================
-   Bazaura design tokens
+   BazAura design tokens — derived from the brand logo (public/logo.png)
    Tailwind v4 is configured CSS-first — every token below becomes a utility,
    e.g. `bg-brand-600`, `text-ink-muted`, `rounded-card`, `shadow-card`.
    ========================================================================== */
 
 @theme {
-  /* Typography */
+  /* Typography — Poppins for headings & wordmark, Plus Jakarta Sans for body */
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-poppins), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
-  /* Brand – deep emerald */
-  --color-brand-50: #ecfdf6;
-  --color-brand-100: #d1faea;
-  --color-brand-200: #a7f3d6;
-  --color-brand-300: #6ee7bd;
-  --color-brand-400: #34d39e;
-  --color-brand-500: #10b984;
-  --color-brand-600: #05966b;
-  --color-brand-700: #047858;
-  --color-brand-800: #065f47;
-  --color-brand-900: #064e3c;
-  --color-brand-950: #022c22;
+  /* Brand – BazAura orange. 500 is the exact logo colour (#EC623A): use it for the
+     logo, icons, badges and large surfaces. Use 600+ for buttons/links with white or
+     on-white text (500 is only 3.3:1 against white; 600 passes WCAG AA). */
+  --color-brand-50: #fff5f1;
+  --color-brand-100: #ffe7dd;
+  --color-brand-200: #ffcbb6;
+  --color-brand-300: #fca684;
+  --color-brand-400: #f5814f;
+  --color-brand-500: #ec623a;
+  --color-brand-600: #cf4520;
+  --color-brand-700: #ad3719;
+  --color-brand-800: #8c2f19;
+  --color-brand-900: #722a19;
+  --color-brand-950: #3e120a;
 
-  /* Accent – saffron (sale, badges, highlights) */
-  --color-accent-50: #fff8eb;
-  --color-accent-100: #feeac7;
-  --color-accent-400: #fbb024;
-  --color-accent-500: #f59e0b;
-  --color-accent-600: #d97706;
+  /* Accent – warm gold (ratings, promo highlights on dark backgrounds) */
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fef3c7;
+  --color-accent-400: #fcc84a;
+  --color-accent-500: #f8b31c;
+  --color-accent-600: #d48c06;
 
-  /* Neutral surfaces & text */
-  --color-ink: #0f172a;
-  --color-ink-muted: #475569;
-  --color-ink-subtle: #94a3b8;
+  /* Neutral surfaces & text — warm greys so they sit well next to orange */
+  --color-ink: #1f1a17;
+  --color-ink-muted: #5c544e;
+  --color-ink-subtle: #a39a93;
   --color-surface: #ffffff;
-  --color-surface-muted: #f8fafc;
-  --color-line: #e2e8f0;
+  --color-surface-muted: #faf7f5;
+  --color-line: #ede7e2;
 
-  /* Status */
-  --color-success: #16a34a;
-  --color-danger: #dc2626;
-  --color-warning: #f59e0b;
+  /* Status — success uses Pakistan green */
+  --color-success: #01803d;
+  --color-success-soft: #e8f6ee;
+  --color-danger: #d92d20;
+  --color-warning: #f8b31c;
 
   /* Radius & shadows */
   --radius-card: 1rem;
-  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px rgb(15 23 42 / 0.06);
-  --shadow-pop: 0 10px 40px rgb(15 23 42 / 0.16);
+  --shadow-card: 0 1px 2px rgb(31 26 23 / 0.04), 0 4px 16px rgb(31 26 23 / 0.06);
+  --shadow-pop: 0 10px 40px rgb(31 26 23 / 0.16);
+  --shadow-brand: 0 8px 24px rgb(236 98 58 / 0.28);
 
   /* Animations */
   --animate-fade-in: fade-in 0.2s ease-out;
@@ -96,7 +100,7 @@
   }
 
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-brand-600;
+    @apply outline-2 outline-offset-2 outline-brand-500;
   }
 
   button:not(:disabled),

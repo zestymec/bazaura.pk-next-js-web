@@ -13,7 +13,7 @@ export async function CategoryGrid() {
         {categories.map((category) => (
           <li key={category.id}>
             <Link href={`/category/${category.slug}`} className="group block text-center">
-              <div className="relative mx-auto aspect-square overflow-hidden rounded-full bg-surface-muted ring-1 ring-line transition group-hover:ring-2 group-hover:ring-brand-600">
+              <div className="relative mx-auto aspect-square overflow-hidden rounded-full bg-surface-muted ring-1 ring-line transition group-hover:ring-2 group-hover:ring-brand-500">
                 <Image
                   src={category.image}
                   alt={category.name}

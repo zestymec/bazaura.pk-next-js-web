@@ -9,7 +9,7 @@ import { useWishlistStore } from "@/store/wishlist-store";
 function CountBadge({ count }: { count: number }) {
   if (count <= 0) return null;
   return (
-    <span className="absolute -top-0.5 -right-0.5 flex size-4.5 items-center justify-center rounded-full bg-accent-500 text-[10px] font-bold text-ink">
+    <span className="absolute -top-0.5 -right-0.5 flex size-4.5 items-center justify-center rounded-full bg-brand-600 text-[10px] font-bold text-white">
       {count > 99 ? "99+" : count}
     </span>
   );

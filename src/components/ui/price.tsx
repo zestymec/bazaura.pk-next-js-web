@@ -21,7 +21,7 @@ export function Price({ price, compareAtPrice, size = "md", showDiscount, classN
           <span className="text-sm text-ink-subtle line-through">
             {formatPrice(compareAtPrice!)}
           </span>
-          {showDiscount && <span className="text-sm font-semibold text-danger">-{discount}%</span>}
+          {showDiscount && <span className="text-sm font-semibold text-brand-600">-{discount}%</span>}
         </>
       )}
     </div>

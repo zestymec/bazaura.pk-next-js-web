@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Get in touch with the Bazaura.pk customer care team.",
+  description: "Get in touch with the BazAura.pk customer care team.",
 };
 
 const channels = [

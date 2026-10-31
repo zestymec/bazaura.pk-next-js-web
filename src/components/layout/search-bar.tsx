@@ -24,12 +24,12 @@ export function SearchBar({ className, autoFocus }: { className?: string; autoFo
         type="search"
         autoFocus={autoFocus}
         placeholder="Search for products, brands and more…"
-        className="h-11 w-full rounded-full border border-line bg-surface-muted pr-12 pl-5 text-sm transition-colors placeholder:text-ink-subtle focus:border-brand-600 focus:bg-white focus:outline-none"
+        className="h-11 w-full rounded-full border border-line bg-surface-muted pr-12 pl-5 text-sm transition-colors placeholder:text-ink-subtle focus:border-brand-500 focus:bg-white focus:outline-none"
       />
       <button
         type="submit"
         aria-label="Search"
-        className="absolute top-1/2 right-1.5 flex size-8 -translate-y-1/2 items-center justify-center rounded-full bg-brand-700 text-white hover:bg-brand-800"
+        className="absolute top-1/2 right-1.5 flex size-8 -translate-y-1/2 items-center justify-center rounded-full bg-brand-500 text-white hover:bg-brand-600"
       >
         <Search className="size-4" />
       </button>

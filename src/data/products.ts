@@ -14,7 +14,7 @@ export const products: Product[] = [
     id: "p_001",
     slug: "classic-cotton-kurta-white",
     name: "Classic Cotton Kurta – White",
-    brand: "Bazaura Basics",
+    brand: "BazAura Basics",
     description:
       "A timeless cotton kurta with a relaxed fit, mandarin collar and hand-finished buttons. Breathable fabric perfect for Pakistani summers.",
     categorySlug: "men",
@@ -33,7 +33,7 @@ export const products: Product[] = [
     id: "p_002",
     slug: "slim-fit-oxford-shirt-blue",
     name: "Slim Fit Oxford Shirt – Sky Blue",
-    brand: "Bazaura Basics",
+    brand: "BazAura Basics",
     description: "Crisp oxford cotton shirt with a button-down collar. Office-ready and weekend-easy.",
     categorySlug: "men",
     price: 2499,

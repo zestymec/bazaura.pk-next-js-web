@@ -2,13 +2,14 @@ import { Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const variants = {
-  primary: "bg-brand-700 text-white hover:bg-brand-800 shadow-sm",
+  primary: "bg-brand-600 text-white hover:bg-brand-700 shadow-sm hover:shadow-brand",
   secondary: "bg-ink text-white hover:bg-ink/90",
   outline: "border border-line bg-white text-ink hover:border-ink hover:bg-surface-muted",
   ghost: "text-ink hover:bg-surface-muted",
   accent: "bg-accent-500 text-ink hover:bg-accent-400",
+  white: "bg-white text-brand-700 hover:bg-brand-50 shadow-sm",
   danger: "bg-danger text-white hover:bg-danger/90",
-  link: "text-brand-700 underline-offset-4 hover:underline px-0 h-auto",
+  link: "text-brand-600 underline-offset-4 hover:underline px-0 h-auto",
 } as const;
 
 const sizes = {

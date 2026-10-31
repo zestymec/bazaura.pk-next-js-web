@@ -5,7 +5,7 @@ const styles: Record<OrderStatus, string> = {
   pending: "bg-amber-50 text-amber-700",
   confirmed: "bg-blue-50 text-blue-700",
   shipped: "bg-indigo-50 text-indigo-700",
-  delivered: "bg-brand-50 text-brand-800",
+  delivered: "bg-success-soft text-success",
   cancelled: "bg-red-50 text-red-700",
 };
 

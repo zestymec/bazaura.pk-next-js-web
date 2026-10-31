@@ -28,8 +28,8 @@ export function Header() {
                 <Link
                   href={item.href}
                   className={cn(
-                    "transition-colors hover:text-brand-700",
-                    item.highlight ? "font-semibold text-danger" : "text-ink-muted",
+                    "transition-colors hover:text-brand-600",
+                    item.highlight ? "font-semibold text-brand-600" : "text-ink-muted",
                   )}
                 >
                   {item.title}

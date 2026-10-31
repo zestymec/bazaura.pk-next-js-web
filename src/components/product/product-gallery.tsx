@@ -19,7 +19,7 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
             aria-current={active === i}
             className={cn(
               "relative aspect-[4/5] w-18 shrink-0 overflow-hidden rounded-lg border-2 transition-colors md:w-full",
-              active === i ? "border-brand-700" : "border-transparent opacity-70 hover:opacity-100",
+              active === i ? "border-brand-500" : "border-transparent opacity-70 hover:opacity-100",
             )}
           >
             <Image src={src} alt="" fill sizes="80px" className="object-cover" />

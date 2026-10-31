@@ -30,7 +30,7 @@ export default function LoginPage() {
       </form>
 
       <p className="mt-8 text-center text-sm text-ink-muted">
-        New to Bazaura?{" "}
+        New to BazAura?{" "}
         <Link href="/register" className="font-semibold text-brand-700 hover:underline">
           Create an account
         </Link>

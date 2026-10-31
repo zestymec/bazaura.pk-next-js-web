@@ -1,5 +1,5 @@
 /**
- * Thin fetch wrapper for the Bazaura FastAPI backend.
+ * Thin fetch wrapper for the BazAura FastAPI backend.
  *
  * While the backend is under development, services return mock data
  * (see `USE_MOCK_API`). Once FastAPI is live, set NEXT_PUBLIC_API_URL and

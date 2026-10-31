@@ -1,11 +1,12 @@
 import { cn } from "@/lib/utils";
 
 const tones = {
-  brand: "bg-brand-700 text-white",
-  sale: "bg-danger text-white",
+  brand: "bg-brand-500 text-white",
+  sale: "bg-brand-600 text-white",
   accent: "bg-accent-500 text-ink",
+  dark: "bg-ink text-white",
   neutral: "bg-surface-muted text-ink-muted border border-line",
-  success: "bg-brand-50 text-brand-800",
+  success: "bg-success-soft text-success",
 } as const;
 
 interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {

@@ -7,7 +7,7 @@ export function NewsletterSection() {
         <div>
           <h2 className="text-2xl font-bold md:text-3xl">Get Rs 500 off your first order</h2>
           <p className="mt-2 text-ink-muted">
-            Join the Bazaura club for exclusive deals, early sale access and new drops.
+            Join the BazAura club for exclusive deals, early sale access and new drops.
           </p>
         </div>
         <div className="md:justify-self-end md:w-full md:max-w-sm">

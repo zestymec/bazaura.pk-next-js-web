@@ -6,7 +6,7 @@ import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Shop All Products",
-  description: "Browse the full Bazaura catalogue — fashion, electronics, home, beauty and more.",
+  description: "Browse the full BazAura catalogue — fashion, electronics, home, beauty and more.",
 };
 
 export default function ShopPage({ searchParams }: PageProps<"/shop">) {

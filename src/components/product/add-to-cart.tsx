@@ -86,7 +86,7 @@ export function AddToCart({ product }: { product: Product }) {
       </div>
 
       {!soldOut && product.stock <= 10 && (
-        <p className="text-sm font-medium text-accent-600">Hurry! Only {product.stock} left in stock.</p>
+        <p className="text-sm font-medium text-brand-600">Hurry! Only {product.stock} left in stock.</p>
       )}
     </div>
   );

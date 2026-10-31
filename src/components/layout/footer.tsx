@@ -12,6 +12,8 @@ const socials = [
   { label: "YouTube", href: siteConfig.socials.youtube },
 ];
 
+const paymentMethods = ["COD", "JazzCash", "Easypaisa", "Visa", "Mastercard"];
+
 export function Footer() {
   return (
     <footer className="mt-auto bg-ink text-white/70">
@@ -21,13 +23,13 @@ export function Footer() {
           <p className="mt-4 max-w-sm text-sm leading-6">{siteConfig.description}</p>
           <ul className="mt-6 space-y-2.5 text-sm">
             <li className="flex items-center gap-2.5">
-              <Phone className="size-4 text-brand-400" /> {siteConfig.contact.phone}
+              <Phone className="size-4 text-brand-500" /> {siteConfig.contact.phone}
             </li>
             <li className="flex items-center gap-2.5">
-              <Mail className="size-4 text-brand-400" /> {siteConfig.contact.email}
+              <Mail className="size-4 text-brand-500" /> {siteConfig.contact.email}
             </li>
             <li className="flex items-center gap-2.5">
-              <MapPin className="size-4 text-brand-400" /> {siteConfig.contact.address}
+              <MapPin className="size-4 text-brand-500" /> {siteConfig.contact.address}
             </li>
           </ul>
         </div>
@@ -68,7 +70,13 @@ export function Footer() {
               </li>
             ))}
           </ul>
-          <p>COD · JazzCash · Easypaisa · Visa · Mastercard</p>
+          <ul className="flex flex-wrap justify-center gap-2" aria-label="Accepted payment methods">
+            {paymentMethods.map((m) => (
+              <li key={m} className="rounded-md bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-white/80">
+                {m}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </footer>

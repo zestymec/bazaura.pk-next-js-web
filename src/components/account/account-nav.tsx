@@ -19,7 +19,7 @@ export function AccountNav() {
             href={item.href}
             className={cn(
               "rounded-lg px-4 py-2.5 text-sm font-medium whitespace-nowrap transition-colors",
-              active ? "bg-brand-50 text-brand-800" : "text-ink-muted hover:bg-surface-muted hover:text-ink",
+              active ? "bg-brand-50 text-brand-700" : "text-ink-muted hover:bg-surface-muted hover:text-ink",
             )}
           >
             {item.title}

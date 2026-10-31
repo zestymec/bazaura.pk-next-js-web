@@ -16,7 +16,7 @@ export default function AddressesPage() {
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
-        <div className="rounded-card border-2 border-brand-700 p-5">
+        <div className="rounded-card border-2 border-brand-500 p-5">
           <div className="flex items-center justify-between">
             <p className="font-semibold">Home</p>
             <Badge tone="success">Default</Badge>

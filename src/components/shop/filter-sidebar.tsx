@@ -17,13 +17,13 @@ function FilterLink({ href, active, children }: { href: string; active: boolean;
       scroll={false}
       className={cn(
         "flex items-center gap-2.5 rounded-lg px-2 py-1.5 text-sm transition-colors hover:bg-surface-muted",
-        active ? "font-semibold text-brand-700" : "text-ink-muted",
+        active ? "font-semibold text-brand-600" : "text-ink-muted",
       )}
     >
       <span
         className={cn(
           "size-4 shrink-0 rounded-full border",
-          active ? "border-[5px] border-brand-700" : "border-line",
+          active ? "border-[5px] border-brand-500" : "border-line",
         )}
         aria-hidden
       />

@@ -20,11 +20,11 @@ export function OrderTotals({ subtotal, shipping }: OrderTotalsProps) {
               <span className="font-semibold text-brand-700">free delivery</span>
             </>
           ) : (
-            <span className="font-semibold text-brand-700">🎉 You&apos;ve unlocked free delivery!</span>
+            <span className="font-semibold text-success">🎉 You&apos;ve unlocked free delivery!</span>
           )}
         </p>
         <div className="h-1.5 overflow-hidden rounded-full bg-line">
-          <div className="h-full rounded-full bg-brand-600 transition-all" style={{ width: `${progress}%` }} />
+          <div className="h-full rounded-full bg-brand-500 transition-all" style={{ width: `${progress}%` }} />
         </div>
       </div>
 

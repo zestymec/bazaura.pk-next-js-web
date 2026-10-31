@@ -143,7 +143,7 @@ export function CheckoutForm() {
                 key={m.value}
                 className={cn(
                   "flex cursor-pointer items-start gap-3 rounded-xl border-2 p-4 transition-colors",
-                  payment === m.value ? "border-brand-700 bg-brand-50/50" : "border-line hover:border-ink-subtle",
+                  payment === m.value ? "border-brand-500 bg-brand-50/60" : "border-line hover:border-ink-subtle",
                 )}
               >
                 <input
@@ -152,7 +152,7 @@ export function CheckoutForm() {
                   value={m.value}
                   checked={payment === m.value}
                   onChange={() => setPayment(m.value)}
-                  className="mt-1 accent-brand-700"
+                  className="mt-1 accent-brand-600"
                 />
                 <span>
                   <span className="block text-sm font-semibold">{m.label}</span>

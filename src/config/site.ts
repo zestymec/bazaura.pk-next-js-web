@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: "Bazaura",
+  name: "BazAura",
   domain: "bazaura.pk",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://bazaura.pk",
-  tagline: "Pakistan's Smart Shopping Destination",
+  tagline: "Pakistan's Trusted Online Bazaar",
   description:
-    "Shop the latest fashion, electronics, home essentials and more at Bazaura.pk. Cash on delivery, fast nationwide shipping and easy returns.",
+    "Shop fashion, electronics, home essentials and more at BazAura.pk — 100% original products, Cash on Delivery, fast delivery across Pakistan and easy 7-day returns.",
   locale: "en_PK",
   currency: "PKR",
   contact: {
