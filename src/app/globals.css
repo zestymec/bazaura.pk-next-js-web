@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Bazaura design tokens
+   Tailwind v4 is configured CSS-first — every token below becomes a utility,
+   e.g. `bg-brand-600`, `text-ink-muted`, `rounded-card`, `shadow-card`.
+   ========================================================================== */
+
+@theme {
+  /* Typography */
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand – deep emerald */
+  --color-brand-50: #ecfdf6;
+  --color-brand-100: #d1faea;
+  --color-brand-200: #a7f3d6;
+  --color-brand-300: #6ee7bd;
+  --color-brand-400: #34d39e;
+  --color-brand-500: #10b984;
+  --color-brand-600: #05966b;
+  --color-brand-700: #047858;
+  --color-brand-800: #065f47;
+  --color-brand-900: #064e3c;
+  --color-brand-950: #022c22;
+
+  /* Accent – saffron (sale, badges, highlights) */
+  --color-accent-50: #fff8eb;
+  --color-accent-100: #feeac7;
+  --color-accent-400: #fbb024;
+  --color-accent-500: #f59e0b;
+  --color-accent-600: #d97706;
+
+  /* Neutral surfaces & text */
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #94a3b8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-line: #e2e8f0;
+
+  /* Status */
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+  --color-warning: #f59e0b;
+
+  /* Radius & shadows */
+  --radius-card: 1rem;
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px rgb(15 23 42 / 0.06);
+  --shadow-pop: 0 10px 40px rgb(15 23 42 / 0.16);
+
+  /* Animations */
+  --animate-fade-in: fade-in 0.2s ease-out;
+  --animate-slide-in-right: slide-in-right 0.28s cubic-bezier(0.32, 0.72, 0, 1);
+  --animate-slide-in-left: slide-in-left 0.28s cubic-bezier(0.32, 0.72, 0, 1);
+  --animate-marquee: marquee 30s linear infinite;
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-in-right {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+  }
+  @keyframes slide-in-left {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-ink;
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-950;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-600;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* ==========================================================================
+   Reusable component classes
+   ========================================================================== */
+
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility section {
+  @apply py-12 md:py-16;
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility prose-policy {
+  @apply text-ink-muted leading-7;
+  & h2 { @apply mt-10 mb-3 text-xl font-semibold text-ink; }
+  & p { @apply mb-4; }
+  & ul { @apply mb-4 list-disc space-y-1 pl-6; }
+}

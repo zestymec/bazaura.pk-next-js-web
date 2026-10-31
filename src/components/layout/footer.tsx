@@ -1,0 +1,76 @@
+import Link from "next/link";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { footerNav } from "@/config/navigation";
+import { siteConfig } from "@/config/site";
+import { NewsletterForm } from "@/components/common/newsletter-form";
+import { Logo } from "./logo";
+
+const socials = [
+  { label: "Facebook", href: siteConfig.socials.facebook },
+  { label: "Instagram", href: siteConfig.socials.instagram },
+  { label: "TikTok", href: siteConfig.socials.tiktok },
+  { label: "YouTube", href: siteConfig.socials.youtube },
+];
+
+export function Footer() {
+  return (
+    <footer className="mt-auto bg-ink text-white/70">
+      <div className="container-page grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-12">
+        <div className="lg:col-span-4">
+          <Logo inverted />
+          <p className="mt-4 max-w-sm text-sm leading-6">{siteConfig.description}</p>
+          <ul className="mt-6 space-y-2.5 text-sm">
+            <li className="flex items-center gap-2.5">
+              <Phone className="size-4 text-brand-400" /> {siteConfig.contact.phone}
+            </li>
+            <li className="flex items-center gap-2.5">
+              <Mail className="size-4 text-brand-400" /> {siteConfig.contact.email}
+            </li>
+            <li className="flex items-center gap-2.5">
+              <MapPin className="size-4 text-brand-400" /> {siteConfig.contact.address}
+            </li>
+          </ul>
+        </div>
+
+        {footerNav.map((group) => (
+          <div key={group.title} className="lg:col-span-2">
+            <h3 className="mb-4 text-sm font-semibold text-white">{group.title}</h3>
+            <ul className="space-y-2.5 text-sm">
+              {group.items.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="transition-colors hover:text-white">
+                    {item.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+
+        <div className="md:col-span-2 lg:col-span-2">
+          <h3 className="mb-4 text-sm font-semibold text-white">Stay in the loop</h3>
+          <p className="mb-4 text-sm">Exclusive deals & new drops, straight to your inbox.</p>
+          <NewsletterForm variant="dark" />
+        </div>
+      </div>
+
+      <div className="border-t border-white/10">
+        <div className="container-page flex flex-col items-center justify-between gap-4 py-6 text-xs sm:flex-row">
+          <p>
+            © {siteConfig.domain} — All rights reserved.
+          </p>
+          <ul className="flex gap-5">
+            {socials.map((s) => (
+              <li key={s.label}>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                  {s.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>COD · JazzCash · Easypaisa · Visa · Mastercard</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
