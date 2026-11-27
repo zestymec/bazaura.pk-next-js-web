@@ -58,9 +58,20 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col items-center justify-between gap-4 py-6 text-xs sm:flex-row">
-          <p>
-            © {siteConfig.domain} — All rights reserved.
-          </p>
+          <div>
+            <p>© {siteConfig.domain} — All rights reserved.</p>
+            <p className="mt-0.5 text-[11px] text-white/50">
+              Designed &amp; Developed by{" "}
+              <a
+                href="https://zestymec.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/80 underline underline-offset-2 transition-colors hover:text-white"
+              >
+                Zestymec
+              </a>
+            </p>
+          </div>
           <ul className="flex gap-5">
             {socials.map((s) => (
               <li key={s.label}>
